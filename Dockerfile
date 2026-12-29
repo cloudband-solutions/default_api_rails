@@ -1,5 +1,5 @@
 # Use ruby version
-FROM ruby:4.0.10-slim
+FROM ruby:4.1-slim
 
 # Install essentials
 # Install system dependencies
